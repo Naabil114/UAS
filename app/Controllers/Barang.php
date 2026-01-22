@@ -147,4 +147,10 @@ class Barang extends BaseController
         }
     }
 
+
+    public function all()
+    {
+        return view('barang/all');
+    }
+
 }
