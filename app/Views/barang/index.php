@@ -66,7 +66,7 @@
                                         <img src="<?= base_url('uploads/barang/' . $u['gambar']) ?>" width="60"
                                             class="rounded shadow-sm">
                                     <?php else: ?>
-                                        <span class="text-muted">No Image</span>
+                                        <span class="text-muted">Tidak ada gambar</span>
                                     <?php endif ?>
                                 </td>
 
